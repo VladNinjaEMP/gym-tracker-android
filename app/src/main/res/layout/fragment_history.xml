@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#0D1117"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WORKOUT HISTORY"
+        android:textColor="#03A9F4"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.08"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="14dp" />
+
+    <!-- בחירת תרגיל מתוך Spinner -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Exercise:"
+        android:textColor="#8B949E"
+        android:textSize="13sp"
+        android:layout_marginBottom="4dp" />
+
+    <Spinner
+        android:id="@+id/spinnerHistoryExercise"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:background="#161B22"
+        android:layout_marginBottom="10dp" />
+
+    <!-- שורת בחירת תאריך + סטים + חזרות + משקל -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/btnPickWorkoutDate"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1.3"
+            android:text="12/12/2026"
+            android:textSize="12sp"
+            android:backgroundTint="#1A237E"
+            android:textColor="#FFFFFF"
+            android:layout_marginEnd="6dp" />
+
+        <EditText
+            android:id="@+id/etLogSets"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="0.8"
+            android:hint="Sets"
+            android:inputType="number"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8B949E"
+            android:backgroundTint="#03A9F4"
+            android:layout_marginEnd="6dp" />
+
+        <EditText
+            android:id="@+id/etLogReps"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="0.8"
+            android:hint="Reps"
+            android:inputType="number"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8B949E"
+            android:backgroundTint="#03A9F4"
+            android:layout_marginEnd="6dp" />
+
+        <EditText
+            android:id="@+id/etLogWeight"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="0.9"
+            android:hint="Kg"
+            android:inputType="numberDecimal"
+            android:gravity="center"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#8B949E"
+            android:backgroundTint="#03A9F4" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnAddWorkoutLog"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="+ LOG WORKOUT SET"
+        android:backgroundTint="#00C853"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_marginBottom="14dp" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvWorkoutHistory"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117">
+
+    <TextView
+        android:id="@+id/tvAnatomyTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FRONT MUSCLES"
+        android:textColor="#03A9F4"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="20dp"
+        android:letterSpacing="0.1"/>
+
+    <!-- מיכל השכבות: כאן נניח את השלד ועליו את כל השרירים -->
+    <FrameLayout
+        android:id="@+id/anatomyContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tvAnatomyTitle"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp">
+
+        <!-- שכבת הבסיס (השלד הריק) - תמונת ברירת המחדל -->
+        <ImageView
+            android:id="@+id/imgBaseSkeleton"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitCenter" />
+
+        <!-- שאר שכבות השרירים (ה-PNG השקופים) יתווספו לכאן אוטומטית דרך קוד ה-Java -->
+    </FrameLayout>
+</RelativeLayout>
